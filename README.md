@@ -3,9 +3,10 @@
 
 > **Status: Coming Soon (Active Development)**  
 > ⭐ **Star** and 👀 **Watch** this repository to get notified when v1.0 and benchmarks go live.  
-> 📺 Watch on YouTube: [VELTRIX ENGINE Official Teaser](https://youtu.be)
+> 📺 Watch on YouTube: [VELTRIX ENGINE Official Teaser]
 
 https://youtu.be/GQO0Q0IcC-g?si=7KHOe9yuUqeXiFXc
+
 
 ---
 
